@@ -1,0 +1,1 @@
+cd into the client folder and run `npm link` to create a symlink of this package in the global node_modules folder. This will allow you to run the cli with the `nim` command
