@@ -1,1 +1,6 @@
-Welcome to the client wiki!
+## Commands
+* signup
+* signin
+* play
+* leaderboard
+* signout
